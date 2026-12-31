@@ -5,6 +5,10 @@ This workspace maintains two independent packages originally created by DesignRe
 - [@gorse/shards-ui](packages/shards-ui) — Bootstrap styles and JavaScript. [MIT license](packages/shards-ui/LICENSE)
 - [@gorse/shards-vue](packages/shards-vue) — Vue 3 components. [MIT license](packages/shards-vue/LICENSE)
 
+## Dashboard
+
+[Shards Dashboard Vue](packages/shards-dashboard-vue) is a private example app that uses both local libraries. After installation, run `pnpm dashboard:dev` from the repository root or `pnpm dashboard:build` for a production build.
+
 ## Development
 
 Use Node.js 22 and pnpm 10.33.0 from the repository root.
