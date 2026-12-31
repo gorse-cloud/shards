@@ -1,6 +1,6 @@
 # Buttons
 
-Buttons are Bootstrap's core component for triggering various actions. In Shards, they're very flxible, support multiple sizes, states and many more.
+Buttons are Bootstrap's core component for triggering various actions. In Shards, they're very flexible, support multiple sizes, states and many more.
 
 
 ## Button Themes
@@ -65,7 +65,7 @@ Using the `pill` prop appiles a larger border radius that make your buttons to l
 
 ## Mixed Styles
 
-Similarly to [Badges](/docs/components/badges) you can also mix both `pill` and `outline` props to get a mixed "outline-pill" result.
+Similarly to [Badges](/components/badge/) you can also mix both `pill` and `outline` props to get a mixed "outline-pill" result.
 
 :::demo
 ```html

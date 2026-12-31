@@ -1,0 +1,24 @@
+{
+  "name": "@gorse/docs",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@gorse/shards-ui": "workspace:^",
+    "@gorse/shards-vue": "workspace:^",
+    "bootstrap": "4.3.1",
+    "vue": "^3.5.35"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.7",
+    "vite": "^8.0.16",
+    "markdown-it": "^14.1.0",
+    "highlight.js": "^11.11.1",
+    "vue-docgen-api": "^4.79.2"
+  }
+}

@@ -7,7 +7,7 @@ Tooltips are powerful components powered behind the scenes by Popper.js that can
 
 ## Directive
 
-You can also create tooltips using the [tooltip directive](/docs/directives/tooltip).
+You can also create tooltips using the [tooltip directive](/directives/tooltip/).
 
 
 ## Basic Example

@@ -11,7 +11,7 @@ By default, cards fill in the full width of their parent element, however this c
 
 <d-card style="max-width: 300px">
     <d-card-header>Card header</d-card-header>
-    <d-card-img src="https://place-hold.it/300x200"/>
+    <d-card-img src="/sample.svg"/>
     <d-card-body title="Lorem Ipsum">
         <p>Lorem ipsum dolor sit amet.</p>
         <d-btn theme="primary">Read more &rarr;</d-btn>
@@ -73,7 +73,7 @@ Using the `<d-card-img>` component you can place a responsive image on top of th
         <d-row>
             <d-col>
                 <d-card>
-                    <d-card-img src="https://place-hold.it/300x200" top />
+                    <d-card-img src="/sample.svg" top />
                     <d-card-body>
                         <div>this is the body contents</div>
                     </d-card-body>
@@ -84,7 +84,7 @@ Using the `<d-card-img>` component you can place a responsive image on top of th
                     <d-card-body>
                         <div>this is the body contents</div>
                     </d-card-body>
-                    <d-card-img src="https://place-hold.it/300x200" bottom />
+                    <d-card-img src="/sample.svg" bottom />
                 </d-card>
             </d-col>
         </d-row>

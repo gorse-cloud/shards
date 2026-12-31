@@ -5,6 +5,8 @@
     "build": "pnpm -r run build",
     "dashboard:dev": "pnpm --filter shards-dashboard-lite-vue serve",
     "dashboard:build": "pnpm --filter shards-dashboard-lite-vue build",
-    "dev": "pnpm --filter @gorse/shards-vue watch"
+    "dev": "pnpm --filter @gorse/shards-vue watch",
+    "docs:dev": "pnpm --filter @gorse/docs dev",
+    "docs:build": "pnpm --filter @gorse/docs build"
   }
 }

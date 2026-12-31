@@ -79,6 +79,7 @@ Inside the `<d-progress>` component you can also stack multiple `<d-progress-bar
 
 <!-- progress-5.vue -->
 ```
+:::
 
 ## Height
 
@@ -93,3 +94,4 @@ Using the `height` prop you can control the progress bar's height.
 </div>
 <!-- progress-6.vue -->
 ```
+:::

@@ -23,8 +23,8 @@ The `<d-form-input>` component is a `text` input by default. However, you can se
 
 <script>
 export default {
-    data: {
-        inputValue: ''
+    data() {
+        return { inputValue: '' }
     }
 }
 </script>

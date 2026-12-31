@@ -11,7 +11,7 @@ The `<d-image>` component is also available as `<d-img>`.
 :::demo
 ```html
 
-<d-img src="https://placeimg.com/640/380/any" fluid />
+<d-img src="/sample.svg" fluid />
 
 <!-- image-1.vue -->
 ```
@@ -25,7 +25,7 @@ Using the `thumbnail` prop you can turn your images into thumbnails.
 :::demo
 ```html
 
-<d-img fluid thumbnail src="https://placeimg.com/200/200/any" />
+<d-img fluid thumbnail src="/sample.svg" />
 
 <!-- image-2.vue -->
 ```
