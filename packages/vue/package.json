@@ -90,7 +90,7 @@
     }
   ],
   "dependencies": {
-    "@gorse/shards-ui": "^3.0.1",
+    "@gorse/shards-ui": "workspace:^",
     "@vuepic/vue-datepicker": "^14.0.0",
     "bootstrap": "^4.1.3",
     "lodash.xor": "^4.5.0",

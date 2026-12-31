@@ -1,0 +1,35 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          registry-url: https://registry.npmjs.org
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - run: pnpm -r pack --pack-destination "$RUNNER_TEMP"
+      - name: Publish changed versions
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before != '0000000000000000000000000000000000000000'
+        env:
+          BEFORE: ${{ github.event.before }}
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        shell: bash
+        run: |
+          git cat-file -e "$BEFORE^{commit}" || git fetch --depth=1 origin "$BEFORE"
+          for pkg in ui vue; do
+            manifest="packages/$pkg/package.json"
+            old=$(git show "$BEFORE:$manifest" | node -p 'JSON.parse(require("fs").readFileSync(0)).version')
+            version=$(node -p "require('./$manifest').version")
+            if [[ "$old" != "$version" ]]; then
+              npm publish "$RUNNER_TEMP/gorse-shards-$pkg-$version.tgz" --access public
+            fi
+          done

@@ -4,6 +4,7 @@
   "version": "3.0.1",
   "main": "dist/js/shards",
   "scripts": {
+    "build": "npm run css && npm run js",
     "start": "npm-run-all --parallel watch serve-dist",
     "copy-html": "copyfiles -f src/extras/*.html dist",
     "copy-images": "copyfiles -u 3 src/extras/images/**/**/**/* dist/images/",

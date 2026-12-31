@@ -1,0 +1,6 @@
+packages:
+  - packages/*
+overrides:
+  'bundlesize@0.18.2>brotli-size': 4.0.0
+onlyBuiltDependencies:
+  - esbuild

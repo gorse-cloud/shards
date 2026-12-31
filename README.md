@@ -1,0 +1,22 @@
+# Shards UI and Shards Vue
+
+This workspace maintains two independent packages originally created by DesignRevision:
+
+- [@gorse/shards-ui](packages/ui) — Bootstrap styles and JavaScript. [MIT license](packages/ui/LICENSE)
+- [@gorse/shards-vue](packages/vue) — Vue 3 components. [MIT license](packages/vue/LICENSE)
+
+## Development
+
+Use Node.js 22 and pnpm 10.33.0 from the repository root.
+
+```sh
+pnpm install --frozen-lockfile
+pnpm build
+pnpm dev
+```
+
+The Vue sandbox imports the local UI package. After editing SCSS, run `pnpm --filter @gorse/shards-ui css` to refresh the stylesheet.
+
+## Releases
+
+Bump the version of each package to publish on `main`. CI builds and packs both packages, then publishes changed versions in dependency order using `NPM_TOKEN`. Use `pnpm pack` so the local workspace dependency becomes a semver range in the published Vue package.
