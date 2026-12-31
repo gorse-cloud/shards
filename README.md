@@ -2,8 +2,8 @@
 
 This workspace maintains two independent packages originally created by DesignRevision:
 
-- [@gorse/shards-ui](packages/ui) — Bootstrap styles and JavaScript. [MIT license](packages/ui/LICENSE)
-- [@gorse/shards-vue](packages/vue) — Vue 3 components. [MIT license](packages/vue/LICENSE)
+- [@gorse/shards-ui](packages/shards-ui) — Bootstrap styles and JavaScript. [MIT license](packages/shards-ui/LICENSE)
+- [@gorse/shards-vue](packages/shards-vue) — Vue 3 components. [MIT license](packages/shards-vue/LICENSE)
 
 ## Development
 

@@ -26,7 +26,8 @@ jobs:
         run: |
           git cat-file -e "$BEFORE^{commit}" || git fetch --depth=1 origin "$BEFORE"
           for pkg in ui vue; do
-            manifest="packages/$pkg/package.json"
+            manifest="packages/shards-$pkg/package.json"
+            git cat-file -e "$BEFORE:$manifest" 2>/dev/null || continue
             old=$(git show "$BEFORE:$manifest" | node -p 'JSON.parse(require("fs").readFileSync(0)).version')
             version=$(node -p "require('./$manifest').version")
             if [[ "$old" != "$version" ]]; then
