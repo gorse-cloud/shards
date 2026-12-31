@@ -62,7 +62,7 @@ Importing single file components is also possible.
 </template>
 
 <script>
-import dButton from '@gorse/shards-vue/src/components/button/Button'
+import dButton from '@gorse/shards-vue/src/components/button/Button.vue'
 
 export default {
     components: {

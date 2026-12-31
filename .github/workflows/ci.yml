@@ -16,7 +16,7 @@ jobs:
           registry-url: https://registry.npmjs.org
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
-      - run: pnpm -r pack --pack-destination "$RUNNER_TEMP"
+      - run: pnpm --filter @gorse/shards-ui --filter @gorse/shards-vue pack --pack-destination "$RUNNER_TEMP"
       - name: Publish changed versions
         if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before != '0000000000000000000000000000000000000000'
         env:

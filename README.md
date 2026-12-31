@@ -17,6 +17,10 @@ pnpm dev
 
 The Vue sandbox imports the local UI package. After editing SCSS, run `pnpm --filter @gorse/shards-ui css` to refresh the stylesheet.
 
+## Documentation
+
+Run `pnpm docs:dev` for the Shards Vue site or `pnpm docs:build` to generate `packages/docs/dist` for static hosting at `/`. The site reads the Markdown, examples and component APIs in `packages/shards-vue/src` when Vite starts. Restart after editing documentation.
+
 ## Releases
 
 Bump the version of each package to publish on `main`. CI builds and packs both packages, then publishes changed versions in dependency order using `NPM_TOKEN`. Use `pnpm pack` so the local workspace dependency becomes a semver range in the published Vue package.

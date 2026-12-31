@@ -189,7 +189,7 @@ You can create seamless input groups using the `seamless` prop.
 <d-input-group seamless>
     <template #prepend>
         <d-input-group-text>
-            <fa :icon="['fas', 'dollar-sign']" />
+            $
         </d-input-group-text>
     </template>
     <d-input placeholder="Total Amount"/>

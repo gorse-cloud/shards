@@ -109,4 +109,4 @@ Using the `href` or `to` prop you can turn your badges into regular or router li
 
 ## Inherited Props
 
-> **Note:** This component is also inheriting the [Link](/docs/components/link) component's props.
+> **Note:** This component is also inheriting the [Link](/components/link/) component's props.

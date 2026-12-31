@@ -30,7 +30,7 @@ Using the `<d-navbar>` component you can create powerful and responsive navigati
         <d-input-group seamless>
             <template #prepend>
                 <d-input-group-text>
-                    <fa :icon="['fas', 'search']" />
+                    Search
                 </d-input-group-text>
             </template>
             <d-input size="sm" placeholder="Search..."/>

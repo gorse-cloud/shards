@@ -3,6 +3,8 @@
   "packageManager": "pnpm@10.33.0",
   "scripts": {
     "build": "pnpm -r run build",
-    "dev": "pnpm --filter @gorse/shards-vue watch"
+    "dev": "pnpm --filter @gorse/shards-vue watch",
+    "docs:dev": "pnpm --filter @gorse/docs dev",
+    "docs:build": "pnpm --filter @gorse/docs build"
   }
 }

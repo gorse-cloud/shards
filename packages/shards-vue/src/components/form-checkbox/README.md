@@ -90,7 +90,7 @@ By default, the `<d-form-checkbox>` component's value will be `true` or `false` 
 ```html
 <template>
   <div>
-    <d-form-checkbox v-model="checked" :indeterminate.sync="indeterminate">
+    <d-form-checkbox v-model="checked" v-model:indeterminate="indeterminate">
       I'm <span v-if="indeterminate">indeterminate 😕</span><span v-else-if="checked">checked 😊</span><span v-else>not checked! 😟</span>
     </d-form-checkbox>
 
